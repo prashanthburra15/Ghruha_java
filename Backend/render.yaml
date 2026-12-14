@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ghruha-backend
+    runtime: docker
+    rootDir: Backend
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
